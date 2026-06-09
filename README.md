@@ -293,3 +293,7 @@ NASA. Open Data Portal. Disponível em: https://data.nasa.gov
 ESA. European Space Agency. Disponível em: https://www.esa.int
 
 INPE. Instituto Nacional de Pesquisas Espaciais. Disponível em: https://www.gov.br/inpe
+
+## Atualização
+
+Projeto revisado e validado para simulação no Wokwi.
