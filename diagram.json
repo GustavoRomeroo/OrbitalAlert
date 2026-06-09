@@ -1,0 +1,265 @@
+{
+  "version": 1,
+  "author": "OrbitAlert",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-uno",
+      "id": "uno",
+      "top": 80,
+      "left": 20,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-lcd1602",
+      "id": "lcd1",
+      "top": -120,
+      "left": 290,
+      "attrs": {
+        "pins": "full"
+      }
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "pot1",
+      "top": 300,
+      "left": 300,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-led",
+      "id": "ledG",
+      "top": 80,
+      "left": 500,
+      "attrs": {
+        "color": "green",
+        "label": "NORMAL"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "ledY",
+      "top": 150,
+      "left": 500,
+      "attrs": {
+        "color": "yellow",
+        "label": "APROX"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "ledR",
+      "top": 220,
+      "left": 500,
+      "attrs": {
+        "color": "red",
+        "label": "ALERTA"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rG",
+      "top": 115,
+      "left": 585,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rY",
+      "top": 185,
+      "left": 585,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rR",
+      "top": 255,
+      "left": 585,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-buzzer",
+      "id": "bz1",
+      "top": 320,
+      "left": 500,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-text",
+      "id": "txt1",
+      "top": -170,
+      "left": 300,
+      "attrs": {
+        "text": "OrbitAlert - Dados Orbitais"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "uno:5V",
+      "lcd1:VDD",
+      "red",
+      []
+    ],
+    [
+      "uno:GND.1",
+      "lcd1:VSS",
+      "black",
+      []
+    ],
+    [
+      "uno:GND.1",
+      "lcd1:V0",
+      "black",
+      []
+    ],
+    [
+      "uno:12",
+      "lcd1:RS",
+      "blue",
+      []
+    ],
+    [
+      "uno:GND.1",
+      "lcd1:RW",
+      "black",
+      []
+    ],
+    [
+      "uno:11",
+      "lcd1:E",
+      "blue",
+      []
+    ],
+    [
+      "uno:5",
+      "lcd1:D4",
+      "green",
+      []
+    ],
+    [
+      "uno:4",
+      "lcd1:D5",
+      "green",
+      []
+    ],
+    [
+      "uno:3",
+      "lcd1:D6",
+      "green",
+      []
+    ],
+    [
+      "uno:2",
+      "lcd1:D7",
+      "green",
+      []
+    ],
+    [
+      "uno:5V",
+      "lcd1:A",
+      "red",
+      []
+    ],
+    [
+      "uno:GND.1",
+      "lcd1:K",
+      "black",
+      []
+    ],
+    [
+      "uno:5V",
+      "pot1:VCC",
+      "red",
+      []
+    ],
+    [
+      "uno:GND.1",
+      "pot1:GND",
+      "black",
+      []
+    ],
+    [
+      "uno:A0",
+      "pot1:SIG",
+      "orange",
+      []
+    ],
+    [
+      "uno:8",
+      "ledG:A",
+      "green",
+      []
+    ],
+    [
+      "ledG:C",
+      "rG:1",
+      "green",
+      []
+    ],
+    [
+      "rG:2",
+      "uno:GND.2",
+      "black",
+      []
+    ],
+    [
+      "uno:9",
+      "ledY:A",
+      "yellow",
+      []
+    ],
+    [
+      "ledY:C",
+      "rY:1",
+      "yellow",
+      []
+    ],
+    [
+      "rY:2",
+      "uno:GND.2",
+      "black",
+      []
+    ],
+    [
+      "uno:10",
+      "ledR:A",
+      "red",
+      []
+    ],
+    [
+      "ledR:C",
+      "rR:1",
+      "red",
+      []
+    ],
+    [
+      "rR:2",
+      "uno:GND.2",
+      "black",
+      []
+    ],
+    [
+      "uno:7",
+      "bz1:2",
+      "purple",
+      []
+    ],
+    [
+      "bz1:1",
+      "uno:GND.2",
+      "black",
+      []
+    ]
+  ],
+  "serialMonitor": {
+    "display": "always",
+    "newline": "lf"
+  }
+}
